@@ -326,12 +326,12 @@ const getAbaFaqItems = (lang: Lang) => [
 ]
 
 const getDownloads = (lang: Lang) => [
-  { color: SKY,   title: lang === 'es' ? 'Lista de Preparación para la Reunión del IEP' : 'IEP Meeting Preparation Checklist', body: lang === 'es' ? 'Qué llevar, qué preguntar y qué esperar — en lenguaje sencillo.' : 'What to bring, ask, and expect — in plain language.' },
-  { color: GREEN, title: lang === 'es' ? 'Registro de Observación de Comportamiento' : 'Behavior Observation Log',           body: lang === 'es' ? 'Registra comportamientos en casa para compartir con tu equipo de terapia.' : 'Track behaviors at home to share with your therapy team.' },
-  { color: GOLD,  title: lang === 'es' ? 'Plantilla de Horario Visual Diario' : 'Visual Daily Schedule Template',     body: lang === 'es' ? 'Horario visual imprimible — ideal para niños que se benefician de rutinas.' : 'Printable visual schedule — great for routine-based kids.' },
-  { color: SKY,   title: lang === 'es' ? 'Cuestionario de Perfil Sensorial' : 'Sensory Profile Questionnaire',      body: lang === 'es' ? 'Identifica sensibilidades sensoriales para compartir con tu terapeuta ocupacional.' : 'Identify sensory sensitivities to share with your OT.' },
-  { color: GREEN, title: lang === 'es' ? 'Glosario de Términos ABA para Padres' : 'ABA Terms for Parents Glossary',     body: lang === 'es' ? 'Guía en lenguaje sencillo de los términos de terapia que usa tu equipo.' : 'Plain-language guide to therapy terms your team uses.' },
-  { color: GOLD,  title: lang === 'es' ? 'Guía de Preguntas para Entrevistar Proveedores' : 'Provider Interview Question Guide',  body: lang === 'es' ? '25 preguntas para hacer antes de elegir cualquier proveedor.' : '25 questions to ask before choosing any provider.' },
+  { color: SKY,   title: lang === 'es' ? 'Lista de Preparación para la Reunión del IEP' : 'IEP Meeting Preparation Checklist', body: lang === 'es' ? 'Qué llevar, qué preguntar y qué esperar — en lenguaje sencillo.' : 'What to bring, ask, and expect — in plain language.', file: '/downloads/IEP_Meeting_Prep_Checklist-L2M.pdf' },
+  { color: GREEN, title: lang === 'es' ? 'Registro de Observación de Comportamiento en Casa' : 'Home Behavior Observation Log', body: lang === 'es' ? 'Registra comportamientos en casa para compartir con tu equipo de terapia.' : 'Track behaviors at home to share with your therapy team.', file: '/downloads/Light2Minds_Home_Behavior_Observation_Log.pdf' },
+  { color: GOLD,  title: lang === 'es' ? 'Horario Visual Matutino' : 'Visual Morning Schedule',     body: lang === 'es' ? 'Horario visual imprimible para rutinas matutinas — despertar, vestirse, desayunar y más.' : 'Printable visual schedule for morning routines — wake up, get dressed, eat breakfast, and more.', file: '/downloads/Visual_Morning_Schedule-L2M.pdf' },
+  { color: SKY,   title: lang === 'es' ? 'Sistema de Tablero Primero-Luego' : 'First-Then Board System',      body: lang === 'es' ? 'Combina una tarea menos preferida con una preferida para fomentar la cooperación.' : 'Pairs a less-preferred task with a preferred one to build cooperation.', file: '/downloads/L2M_First_Then_Board_System.pdf' },
+  { color: GREEN, title: lang === 'es' ? 'Glosario de Términos ABA para Padres' : 'ABA Terms for Parents — Glossary',     body: lang === 'es' ? 'Guía en lenguaje sencillo de los términos de terapia que usa tu equipo.' : 'Plain-language guide to therapy terms your team uses.', file: '/downloads/Light2Minds_ABA_Terms_for_Parents_Glossary.pdf' },
+  { color: GOLD,  title: lang === 'es' ? 'Guía de Preguntas para Entrevistar Proveedores' : 'Provider Interview Question Guide',  body: lang === 'es' ? '25 preguntas para hacer antes de elegir cualquier proveedor.' : '25 questions to ask before choosing any provider.', file: '/downloads/Provider_Interview_Question_Guide-L2M.pdf' },
 ]
 
 // ── Expandable condition card ─────────────────────────────────────────────────
@@ -812,13 +812,15 @@ export default function ParentsPage() {
                 <div className="p-4 flex flex-col flex-1">
                   <h3 className="text-[12.5px] font-semibold text-navy-900 mb-1 leading-snug">{d.title}</h3>
                   <p className="text-[11.5px] text-navy-800/45 leading-relaxed flex-1 mb-3">{d.body}</p>
-                  <button
+                  <a
+                    href={d.file}
+                    download
                     className="inline-flex items-center gap-1.5 text-[11.5px] font-bold self-start px-3 py-1.5 rounded-full transition-all duration-150 hover:-translate-y-0.5"
                     style={{ backgroundColor: d.color + '15', color: d.color === GOLD ? '#B8900E' : d.color }}
                   >
                     {lang === 'es' ? 'Descargar Gratis' : 'Download Free'}
                     <svg className="w-3 h-3" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><path d="M7 1v8M4 6l3 3 3-3M2 11h10" /></svg>
-                  </button>
+                  </a>
                 </div>
               </motion.div>
             ))}
