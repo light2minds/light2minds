@@ -19,18 +19,6 @@ function ArrowRight() {
   )
 }
 
-function Stars() {
-  return (
-    <div className="flex gap-0.5 mb-3">
-      {[...Array(5)].map((_, i) => (
-        <svg key={i} className="w-3.5 h-3.5" viewBox="0 0 16 16" fill="#FFE030">
-          <path d="M8 1l1.8 3.6 4 .6-2.9 2.8.7 4L8 10l-3.6 2 .7-4L2.2 5.2l4-.6z" />
-        </svg>
-      ))}
-    </div>
-  )
-}
-
 function ChevronDown({ open }: { open: boolean }) {
   return (
     <svg
@@ -523,11 +511,9 @@ export default function ParentsPage() {
 
       {/* ── Family Consultation (merged) ── */}
       <section style={{ backgroundColor: '#0D1B2E' }} className="py-12 lg:py-16 border-t border-navy-900" id="sessions">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="max-w-3xl mx-auto px-6 lg:px-12 text-center">
 
-            {/* Left — copy + CTA */}
-            <motion.div {...fade} transition={{ duration: 0.6 }}>
+            <motion.div {...fade} transition={{ duration: 0.6 }} className="flex flex-col items-center">
               <p className="text-[11px] font-semibold tracking-[0.14em] uppercase mb-4" style={{ color: 'rgba(255,224,48,0.7)' }}>
                 {lang === 'es' ? 'Consulta Familiar' : 'Family Consultation'}
               </p>
@@ -539,7 +525,7 @@ export default function ParentsPage() {
                   ? 'Una sesión individual con un especialista en salud conductual — tiempo dedicado a entender el diagnóstico de tu hijo, responder cada pregunta, y salir con un plan claro y personalizado.'
                   : "A 1-on-1 session with a behavioral health specialist — dedicated time to understand your child's diagnosis, answer every question, and leave with a clear, personalized plan."}
               </p>
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-8 text-left inline-block">
                 {(lang === 'es' ? [
                   'Entender el diagnóstico y el perfil de desarrollo de tu hijo',
                   'Revisar informes de evaluación y recomendaciones de terapia',
@@ -563,7 +549,7 @@ export default function ParentsPage() {
                   </li>
                 ))}
               </ul>
-              <div className="flex flex-wrap gap-3">
+              <div className="flex flex-wrap justify-center gap-3">
                 <a
                   href="https://light-2-minds.myshopify.com/products/book-a-family-consultation"
                   target="_blank"
@@ -589,38 +575,6 @@ export default function ParentsPage() {
               </div>
             </motion.div>
 
-            {/* Right — testimonials */}
-            <motion.div {...fade} transition={{ duration: 0.5, delay: 0.12 }}>
-              <div className="rounded-2xl p-6 border" style={{ backgroundColor: 'rgba(255,255,255,0.04)', borderColor: 'rgba(255,255,255,0.08)' }}>
-                <p className="text-[11px] font-semibold tracking-[0.12em] uppercase mb-5" style={{ color: 'rgba(255,255,255,0.30)' }}>
-                  {lang === 'es' ? 'Lo que dicen los padres' : 'What parents say'}
-                </p>
-                <div className="space-y-6">
-                  <blockquote>
-                    <Stars />
-                    <p className="text-[13.5px] italic leading-relaxed mb-3" style={{ color: 'rgba(255,255,255,0.65)' }}>
-                      {lang === 'es'
-                        ? <>&ldquo;Después de nuestra sesión finalmente entendí el informe de evaluación de mi hija. Fui a la reunión del IEP preparada, y por primera vez realmente abogué por lo que ella necesitaba.&rdquo;</>
-                        : <>&ldquo;After our session I finally understood my daughter&apos;s evaluation report. I went to the IEP meeting prepared, and for the first time I actually advocated for what she needed.&rdquo;</>}
-                    </p>
-                    <cite className="text-[11px] font-semibold not-italic tracking-[0.06em] uppercase" style={{ color: 'rgba(255,255,255,0.25)' }}>{lang === 'es' ? '— Madre/Padre de Florida' : '— Florida Parent'}</cite>
-                  </blockquote>
-                  <div className="pt-6" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
-                    <blockquote>
-                      <Stars />
-                      <p className="text-[13.5px] italic leading-relaxed mb-3" style={{ color: 'rgba(255,255,255,0.65)' }}>
-                        {lang === 'es'
-                          ? <>&ldquo;La sesión me dio una hoja de ruta que no sabía que necesitaba — y la confianza para usarla.&rdquo;</>
-                          : <>&ldquo;The session gave me a roadmap I didn&apos;t know I needed — and the confidence to use it.&rdquo;</>}
-                      </p>
-                      <cite className="text-[11px] font-semibold not-italic tracking-[0.06em] uppercase" style={{ color: 'rgba(255,255,255,0.25)' }}>{lang === 'es' ? '— Madre/Padre de Florida' : '— Florida Parent'}</cite>
-                    </blockquote>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-
-          </div>
         </div>
       </section>
 
