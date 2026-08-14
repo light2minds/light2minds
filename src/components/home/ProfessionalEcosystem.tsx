@@ -55,16 +55,6 @@ const getAreas = (lang: Lang) => [
     badgeKey: null,
     external: false,
   },
-  {
-    id: '06',
-    title: lang === 'es' ? 'Apertura de tu Centro' : 'Center Startup',
-    body: lang === 'es'
-      ? 'Una guía completa para abrir tu propia práctica de ABA — desde la formación de la entidad hasta tu primera sesión con un cliente.'
-      : 'A complete guide to opening your own ABA practice — from entity formation to your first client session.',
-    href: '/aba-center',
-    badgeKey: null,
-    external: false,
-  },
 ]
 
 const AREA_COLORS = ['#5BC4F8', '#2EBB50', '#FFE030', '#8B5CF6', '#64AF92', '#5BC4F8']

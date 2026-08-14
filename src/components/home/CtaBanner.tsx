@@ -53,13 +53,6 @@ export default function CtaBanner() {
             I&apos;m an RBT / Professional
             <span className="w-4 h-px bg-current" />
           </Link>
-          <Link
-            href="/aba-center"
-            className="inline-flex items-center gap-3 text-[13px] font-semibold text-navy-900 border border-navy-900/20 px-6 py-3 rounded-full hover:bg-navy-900 hover:text-white transition-all duration-200"
-          >
-            ABA Center Startup
-            <span className="w-4 h-px bg-current" />
-          </Link>
         </motion.div>
       </div>
     </section>
