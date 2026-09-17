@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Plus_Jakarta_Sans, Instrument_Serif } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -65,6 +66,7 @@ export default function RootLayout({
             <Footer />
           </CartProvider>
         </Providers>
+        <Analytics />
       </body>
     </html>
   )
