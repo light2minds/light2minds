@@ -11,6 +11,9 @@ export const metadata = {
   title: 'Light2Minds — Behavioral & Neurodevelopmental Guidance · Florida',
   description:
     'Light2Minds supports Florida families of children with autism, ADHD, and developmental challenges, and prepares RBT professionals for rewarding careers in ABA therapy.',
+  other: {
+    'business-profile-verification': 'ZQzJHPD3jBu9G3JIfd-cP29vulgs0Dxy4qoD4cedgts',
+  },
 }
 
 export default function HomePage() {
